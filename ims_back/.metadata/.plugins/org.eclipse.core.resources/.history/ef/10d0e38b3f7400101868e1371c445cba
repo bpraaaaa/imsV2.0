@@ -1,0 +1,13 @@
+package com.back.ims.entity;
+
+import java.util.List;
+
+public class Class {
+	
+	private int class_id;
+	private int std;
+	private char div;
+	private int class_teacher;
+	private List<Integer> class_studs;
+
+}

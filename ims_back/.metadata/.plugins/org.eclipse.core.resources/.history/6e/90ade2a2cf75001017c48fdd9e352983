@@ -1,0 +1,16 @@
+package com.back.ims.serviceImplementation;
+
+import java.util.Optional;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+import com.back.ims.entity.User;
+import com.back.ims.repositoryInterface.UserRepoInterface;
+import com.back.ims.serviceInterface.LoginServiceInterface;
+
+public class LoginServiceImplementation implements LoginServiceInterface {
+	
+	@Autowired
+	UserRepoInterface userRepo;
+
+}

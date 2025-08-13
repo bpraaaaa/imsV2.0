@@ -1,0 +1,107 @@
+package com.back.ims.controller;
+
+import java.util.List;
+import java.util.Optional;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.CrossOrigin;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.back.ims.entity.Project;
+import com.back.ims.serviceInterface.ProjectServiceInterface;
+
+@RestController
+@RequestMapping("/project")
+@CrossOrigin(origins = "*")
+public class ProjectController {
+	
+	@Autowired
+	ProjectServiceInterface projService;
+	
+	@GetMapping("/all")
+	public List<Project> getAllProjects() {
+		return projService.getAllProjects();
+	}// http://localhost:8080/project/all
+	
+	@GetMapping("/supervisor/{id}")
+	public Optional<Project> getProjectBySupervisor(@PathVariable int id) {
+		return projService.getProjectBySupervisor(id);
+	}// http://localhost:8080/project/supervisor/2
+	
+	@GetMapping("/member/{id}")
+	public Optional<Project> getProjectByMember(@PathVariable int id) {
+		System.out.println(id);
+		return projService.getProjectByMembers(id);
+	}// http://localhost:8080/project/member/5
+	
+	
+	
+	////////////////////////////// post ////////////////////////////
+	
+	@PostMapping("/add")
+	public ResponseEntity<?> addProject(@RequestBody Project sentProject){
+		System.out.println(sentProject);
+		try {
+			Project addedProject = projService.addProject(sentProject);
+			return new ResponseEntity<>(addedProject, HttpStatus.OK);
+		} catch (Exception e) {
+			return new ResponseEntity<>(e.getMessage(), HttpStatus.NOT_ACCEPTABLE);
+		}
+	}// http://localhost:8080/project/add {    "proj_name": "testproj",    "proj_status": "planned",    "supervisor": 2 }
+	
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

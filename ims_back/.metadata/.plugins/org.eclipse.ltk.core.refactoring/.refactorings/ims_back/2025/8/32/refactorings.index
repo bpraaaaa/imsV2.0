@@ -1,0 +1,8 @@
+1754660186307	Rename package 'com.back.ims.repository'
+1754661767065	Rename package 'com.back.ims.service'
+1754661993556	Delete element
+1754662009393	Rename type 'UserInterface'
+1754662017915	Rename type 'ProjectInterface'
+1754662026187	Rename type 'ClassesInterface'
+1754662036029	Rename type 'AttendanceRequestInterface'
+1754662044794	Rename type 'AttendanceInterface'

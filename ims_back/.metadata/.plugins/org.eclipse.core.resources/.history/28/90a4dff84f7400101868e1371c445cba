@@ -1,0 +1,24 @@
+package com.back.ims.entity;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name = "attendance_request")
+public class AttendanceRequest {
+	
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
+	private int req_id;
+	
+	@Column(nullable = false)
+	private int att_id;
+
+	@Column(length = 7, nullable = false)
+	private String req_status;
+
+}

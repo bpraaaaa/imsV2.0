@@ -1,0 +1,7 @@
+package com.back.ims.repositoryImplementation;
+
+import com.back.ims.repositoryInterface.UserInterface;
+
+public class UserImplementation implements UserInterface{
+
+}

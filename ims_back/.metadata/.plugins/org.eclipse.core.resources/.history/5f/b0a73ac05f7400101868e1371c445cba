@@ -1,0 +1,9 @@
+package com.back.ims.repositoryInterface;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.back.ims.entity.Project;
+
+public interface ProjectInterface extends JpaRepository<Project, Integer> {
+
+}

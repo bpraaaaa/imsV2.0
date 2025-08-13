@@ -1,0 +1,40 @@
+package com.back.ims.controller;
+
+import java.util.List;
+import java.util.Optional;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.CrossOrigin;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.back.ims.entity.Classes;
+import com.back.ims.entity.Project;
+import com.back.ims.serviceInterface.ClassesServiceInterface;
+
+@RestController
+@RequestMapping("/classes")
+@CrossOrigin(origins = "*")
+public class ClassesController {
+
+	@Autowired
+	ClassesServiceInterface classesService;
+	
+	@GetMapping("/all")
+	public List<Classes> getAllClasses() {
+		return classesService.getAllClasses();
+	}// http://localhost:8080/classes/all
+	
+	@GetMapping("/teacher/{id}")
+	public Optional<Classes> getProjectByTeacher(@PathVariable int id) {
+		return classesService.getProjectByTeacher(id);
+	}// http://localhost:8080/classes/teacher/2
+	
+	@GetMapping("/student/{id}")
+	public List<Classes> getClassesByUserId(@PathVariable int id) {
+		return classesService.getClassesByUserId(id);
+	}// http://localhost:8080/project/member/5
+
+}

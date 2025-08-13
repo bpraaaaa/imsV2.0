@@ -1,0 +1,24 @@
+package com.back.ims.serviceInterface;
+
+import java.util.List;
+import java.util.Optional;
+
+import com.back.ims.entity.Attendance;
+import com.back.ims.entity.Project;
+import com.back.ims.entity.User;
+
+public interface AttendanceServiceInterface {
+	
+	//////////////get///////////////////
+	
+	List<Attendance> getAllAttendance();
+	
+//	List<Attendance> getAttendaceByProject(Project sentProj);
+	
+	////////////
+	List<Attendance> getAttendaceByProjectId(int id);
+	/////////////
+	
+	List<Attendance> getAttendaceByStudent(User sentUser);
+
+}

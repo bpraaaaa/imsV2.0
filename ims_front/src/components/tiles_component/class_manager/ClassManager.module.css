@@ -1,0 +1,173 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+.heading {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.description {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* FORM */
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.form input,
+.form select {
+  flex: 1;
+  min-width: 150px;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.form input:focus,
+.form select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
+  outline: none;
+}
+
+.form button {
+  padding: 10px 18px;
+  background: #10b981; /* Green for Add */
+  color: #fff;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.1s;
+}
+
+.form button:hover {
+  background: #059669;
+}
+
+.form button:active {
+  transform: scale(0.97);
+}
+
+/* CLASS LIST */
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list li {
+  background: #f9fafb;
+  padding: 14px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.classRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.list strong {
+  font-size: 1rem;
+  color: #111;
+}
+
+.list button {
+  background: #3b82f6; /* Default blue for Show Students */
+  color: #fff;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.25s, transform 0.1s;
+}
+
+.list button:hover {
+  background: #2563eb;
+}
+
+.list button:active {
+  transform: scale(0.96);
+}
+
+.list button:nth-of-type(2) {
+  background: #ef4444; /* Red for Delete */
+}
+
+.list button:nth-of-type(2):hover {
+  background: #dc2626;
+}
+
+/* STUDENTS PANEL */
+.studentList {
+  margin-top: 8px;
+  padding: 12px;
+  background: #f0f9ff;
+  border-radius: 8px;
+  border: 1px solid #bae6fd;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.studentList li {
+  padding: 6px 0;
+  border-bottom: 1px solid #e0f2fe;
+}
+
+.studentList li:last-child {
+  border-bottom: none;
+}
+
+/* FEEDBACK */
+.error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+
+.success {
+  background: #dcfce7;
+  color: #15803d;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

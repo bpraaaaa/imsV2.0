@@ -1,0 +1,12 @@
+package com.back.ims.entity;
+
+public class User {
+	
+	private int user_id;
+	private String f_name;
+	private String l_name;
+	private String email;
+	private String pass;
+	private String role;
+
+}

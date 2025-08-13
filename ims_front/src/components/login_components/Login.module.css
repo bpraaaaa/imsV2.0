@@ -1,0 +1,123 @@
+.container {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e6ecff, #d0e1ff);
+  padding: 2rem;
+}
+
+.form {
+  background: #ffffff;
+  padding: 2.5rem 2.5rem;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  width: 100%;
+  max-width: 420px;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.form:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.heading {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  text-align: center;
+  color: #2d2d2d;
+}
+
+.subheading {
+  font-size: 1rem;
+  text-align: center;
+  color: #666;
+  margin-bottom: 1.8rem;
+}
+
+.label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #c8c8c8;
+  border-radius: 8px;
+  margin-bottom: 1.25rem;
+  font-size: 1rem;
+  outline: none;
+  background-color: #fafafa;
+  transition: border 0.2s ease-in-out, background-color 0.2s ease-in-out;
+}
+
+.input:focus {
+  border-color: #4a90e2;
+  background-color: #fff;
+}
+
+.passwordWrapper {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.toggleButton {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent; /* fully transparent */
+  border: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: #4a90e2;
+  font-weight: 500;
+  padding: 0; /* no extra padding */
+  outline: none;
+}
+
+.toggleButton:hover {
+  text-decoration: underline;
+  background-color: transparent; /* stays transparent */
+}
+
+
+.button {
+  width: 100%;
+  padding: 0.85rem;
+  background: linear-gradient(90deg, #4a90e2, #3b7ed0);
+  color: white;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: background 0.3s ease, transform 0.2s ease-in-out;
+}
+
+.button:hover {
+  background: linear-gradient(90deg, #3b7ed0, #2e6cbf);
+  transform: translateY(-2px);
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+.error {
+  background-color: #ffe9e9;
+  color: #d8000c;
+  padding: 0.75rem 1rem;
+  border: 1px solid #f5b8b8;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  text-align: center;
+}

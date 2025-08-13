@@ -1,0 +1,11 @@
+package com.back.ims.entity;
+
+public class Attendance {
+
+	private int att_id;
+	private int stud_id;
+	private int proj_id;
+	private String att_status;
+	
+	
+}

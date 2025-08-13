@@ -1,0 +1,9 @@
+package com.back.ims.entity;
+
+public class AttendanceRequest {
+	
+	private int req_id;
+	private int att_id;
+	private String req_status;
+
+}

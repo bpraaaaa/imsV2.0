@@ -1,0 +1,129 @@
+.container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+}
+
+.heading {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.form input {
+  flex: 1 1 200px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Primary (Add/Update) Button */
+button:not(.cancelBtn):not(.dangerBtn):not(.secondaryBtn) {
+  background-color: #007bff;
+  color: white;
+}
+
+button:not(.cancelBtn):not(.dangerBtn):not(.secondaryBtn):hover {
+  background-color: #0056b3;
+}
+
+/* Cancel Button */
+.cancelBtn {
+  background-color: #6c757d;
+  color: white;
+}
+
+.cancelBtn:hover {
+  background-color: #5a6268;
+}
+
+/* Delete/Danger Button */
+.dangerBtn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.dangerBtn:hover {
+  background-color: #a71d2a;
+}
+
+/* Secondary Button (View Details / Hide Details) */
+.secondaryBtn {
+  background-color: #17a2b8;
+  color: white;
+}
+
+.secondaryBtn:hover {
+  background-color: #117a8b;
+}
+
+/* Table styling */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.table th, .table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.table th {
+  background-color: #f4f4f4;
+  text-align: left;
+}
+
+.table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Details section under expanded rows */
+.detailsSection {
+  padding: 10px;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+}
+
+.detailsSection h4 {
+  margin-bottom: 5px;
+  color: #333;
+}
+
+/* Password Field with Toggle */
+.passwordWrapper {
+  position: relative;
+  flex: 1 1 200px;
+}
+
+.toggleButton {
+  position: absolute;
+  right: 2.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 0.75rem;
+  color: #007bff;
+  background: transparent;
+}
+.toggleButton:hover {
+  text-decoration: underline;
+}

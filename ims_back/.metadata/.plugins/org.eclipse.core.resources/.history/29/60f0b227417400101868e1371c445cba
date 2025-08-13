@@ -1,0 +1,18 @@
+package com.back.ims.entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name = "attendance")
+public class Attendance {
+
+	@Id
+	private int att_id;
+	private int stud_id;
+	private int proj_id;
+	private String att_status;
+	
+	
+}

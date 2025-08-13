@@ -1,0 +1,31 @@
+package com.back.ims.serviceImplementation;
+
+import java.util.List;
+import java.util.Optional;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.back.ims.entity.Project;
+import com.back.ims.entity.User;
+import com.back.ims.repositoryInterface.ProjectRepoInterface;
+import com.back.ims.serviceInterface.ProjectServiceInterface;
+
+@Service
+public class ProjectServiceImplementation implements ProjectServiceInterface {
+	
+	@Autowired
+	ProjectRepoInterface projRepo;
+
+	@Override
+	public List<Project> getAllProjects() {
+		return projRepo.findAll();
+	}
+
+	@Override
+	public Optional<Project> getProjectBySupervisor(User sentUser) {
+		return projRepo.getProjectBySupervisor(sentUser);
+	}
+	
+
+}

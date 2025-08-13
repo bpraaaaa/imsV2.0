@@ -1,0 +1,11 @@
+package com.back.ims.serviceInterface;
+
+import java.util.List;
+
+import com.back.ims.entity.AttendanceRequest;
+
+public interface AttendanceRequestServiceInterface {
+	
+	List<AttendanceRequest> getAllAttReq();
+
+}

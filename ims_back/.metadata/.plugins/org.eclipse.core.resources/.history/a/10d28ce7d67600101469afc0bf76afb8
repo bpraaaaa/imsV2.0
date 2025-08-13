@@ -1,0 +1,17 @@
+package com.back.ims.serviceInterface;
+
+import java.util.List;
+import java.util.Optional;
+
+import com.back.ims.entity.Classes;
+import com.back.ims.entity.Project;
+
+public interface ClassesServiceInterface {
+	
+	List<Classes> getAllClasses();
+	
+	Optional<Classes> getProjectByTeacher(int id);
+
+	List<Classes> getClassesByUserId(int id);
+
+}

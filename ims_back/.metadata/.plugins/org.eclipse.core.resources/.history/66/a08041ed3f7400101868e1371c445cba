@@ -1,0 +1,21 @@
+package com.back.ims.entity;
+
+import java.util.List;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+
+
+
+@Entity
+@Table(name = "project")
+public class Project {
+	
+
+	private int proj_id;
+	private String proj_name;
+	private int proj_supervisor;
+	private List<Integer> proj_members;
+	private String proj_status;
+
+}

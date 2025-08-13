@@ -1,0 +1,15 @@
+package com.back.ims.serviceImplementation;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.back.ims.repositoryInterface.AttendanceRequestRepoInterface;
+import com.back.ims.serviceInterface.AttendanceRequestServiceInterface;
+
+@Service
+public class AttendanceRequestServiceImplementation implements AttendanceRequestServiceInterface{
+	
+	@Autowired
+	AttendanceRequestRepoInterface attReqRepo;
+
+}

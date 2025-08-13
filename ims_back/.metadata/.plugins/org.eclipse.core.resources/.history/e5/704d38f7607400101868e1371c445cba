@@ -1,0 +1,11 @@
+package com.back.ims.repositoryInterface;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import com.back.ims.entity.Classes;
+
+@Repository
+public interface ClassesInterface extends JpaRepository<Classes, Integer> {
+
+}

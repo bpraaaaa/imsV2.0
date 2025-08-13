@@ -1,0 +1,7 @@
+package com.back.ims.serviceInterface;
+
+public interface UserServiceInterface {
+	
+	List<>
+
+}

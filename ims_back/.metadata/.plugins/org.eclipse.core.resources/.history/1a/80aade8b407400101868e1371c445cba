@@ -1,0 +1,19 @@
+package com.back.ims.entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name = "user")
+public class User {
+	
+	@Id
+	private int user_id;
+	private String f_name;
+	private String l_name;
+	private String email;
+	private String pass;
+	private String role;
+
+}

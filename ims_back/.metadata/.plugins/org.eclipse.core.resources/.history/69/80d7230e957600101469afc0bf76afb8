@@ -1,0 +1,29 @@
+package com.back.ims.controller;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.CrossOrigin;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.back.ims.entity.Project;
+import com.back.ims.serviceInterface.ProjectServiceInterface;
+
+@RestController
+@RequestMapping("/project")
+@CrossOrigin(origins = "*")
+public class ProjectController {
+	
+	@Autowired
+	ProjectServiceInterface projService;
+	
+	
+	
+	@GetMapping("/all")
+	public List<Project> getAllProjects() {
+		return projService.getAllProjects();
+	}// http://localhost:8080/project/all
+	
+}

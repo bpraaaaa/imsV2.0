@@ -1,0 +1,30 @@
+package com.back.ims.serviceImplementation;
+
+import java.util.Optional;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+import org.springframework.web.bind.annotation.PathVariable;
+
+import com.back.ims.entity.User;
+import com.back.ims.repositoryInterface.UserRepoInterface;
+import com.back.ims.serviceInterface.LoginServiceInterface;
+
+@Service
+public class LoginServiceImplementation implements LoginServiceInterface {
+	
+	@Autowired
+	UserRepoInterface userRepo;
+
+	@Override
+	public Optional<User> getUserByEmail(String email) {
+		 Optional<User> foundUser = userRepo.getUserByEmail(email);
+		 
+		 
+		 
+		 
+		 
+		 return
+	}
+
+}

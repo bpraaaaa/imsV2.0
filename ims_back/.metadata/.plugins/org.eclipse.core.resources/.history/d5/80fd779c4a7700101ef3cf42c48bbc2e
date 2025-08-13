@@ -1,0 +1,23 @@
+package com.back.ims.serviceImplementation;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.back.ims.entity.Attendance;
+import com.back.ims.repositoryInterface.AttendanceRepoInterface;
+import com.back.ims.serviceInterface.AttendanceServiceInterface;
+
+@Service
+public class AttendanceServiceImplementation implements AttendanceServiceInterface{
+	
+	@Autowired
+	AttendanceRepoInterface attRepo;
+
+	@Override
+	public List<Attendance> getAllAttendance() {
+		return attRepo.findAll();
+	}
+
+}

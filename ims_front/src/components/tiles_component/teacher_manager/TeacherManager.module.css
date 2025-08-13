@@ -1,0 +1,141 @@
+.teacherManager {
+  padding: 24px;
+  max-width: 1000px;
+  margin: auto;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.teacherManager h2 {
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.teacherManager p {
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.form input,
+.form select {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  flex: 1 1 200px;
+  font-size: 14px;
+  background-color: #fff;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form input:focus,
+.form select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+  outline: none;
+}
+
+/* Primary Action Button */
+.form button,
+.teacherManager > button {
+  padding: 10px 18px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.form button:hover,
+.teacherManager > button:hover {
+  background-color: #0056b3;
+}
+
+/* Cancel Button */
+.cancelBtn {
+  margin-left: 10px;
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.cancelBtn:hover {
+  background-color: #d6d6d6;
+}
+
+/* Password Field with Toggle */
+.passwordWrapper {
+  position: relative;
+  flex: 1 1 200px;
+}
+
+.toggleButton {
+  position: absolute;
+  right: 1.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 0.75rem;
+  color: #007bff;
+  background: transparent;
+}
+.toggleButton:hover {
+  text-decoration: underline;
+}
+
+/* Table Styling */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+.table th,
+.table td {
+  border: 1px solid #e0e0e0;
+  padding: 12px 10px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+.table tbody tr:hover {
+  background-color: #f5faff;
+}
+
+.table button {
+  padding: 6px 12px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.table button:hover {
+  background-color: #c82333;
+}
+
+/* Edit Button */
+.table button:first-of-type {
+  background-color: #0056b3;
+}
+
+.table button:first-of-type:hover {
+  background-color: #00408f;
+}

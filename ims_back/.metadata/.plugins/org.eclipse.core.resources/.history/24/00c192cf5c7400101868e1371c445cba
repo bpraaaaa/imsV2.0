@@ -1,0 +1,5 @@
+package com.back.ims.repositoryInterface;
+
+public interface UserInterface {
+
+}

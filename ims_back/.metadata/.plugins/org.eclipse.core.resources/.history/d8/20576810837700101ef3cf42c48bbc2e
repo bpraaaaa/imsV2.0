@@ -1,0 +1,22 @@
+package com.back.ims.serviceInterface;
+
+import java.util.List;
+import java.util.Optional;
+
+import com.back.ims.entity.Project;
+
+public interface ProjectServiceInterface {
+
+	////////////// get///////////////////
+
+	List<Project> getAllProjects();
+
+	Optional<Project> getProjectBySupervisorId(int id);
+
+	List<Project> getProjectsByMemberId(int id);
+
+	////////////// Post///////////////////
+
+	Project addProject(Project sentProject);
+
+}
